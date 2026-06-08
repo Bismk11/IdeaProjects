@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<!-- Bismarck Rivera Zavala -->
+
+<GridPane
+        xmlns:fx="http://javafx.com/fxml"
+        fx:controller="mx.edu.itsur.javafxloginfxml.LoginController"
+
+        stylesheets="@login.css"
+
+        hgap= "10" vgap= "10" alignment="center">
+
+    <padding><!-- Relleno -->
+        <Insets top = "20" left = "20" right ="20" bottom="20"/>
+    </padding>
+
+    <!-- Texto Bienvenido -->
+    <Text text = "Bienvenido!!"
+          fx:id="welcomeText"
+            GridPane.columnIndex="0"
+            GridPane.rowIndex="0"
+            GridPane.columnSpan="2"
+    />
+
+    <!-- Etiqueta y campo para Username -->
+    <Label text = "Username: "
+           GridPane.columnIndex="0"
+           GridPane.rowIndex="1"
+    />
+    <TextField
+            fx:id="txtUsername"
+            GridPane.columnIndex="1"
+            GridPane.rowIndex="1"
+    />
+
+    <!-- Etiqueta y campo para Password -->
+    <Label text = "Password: "
+            GridPane.columnIndex="0"
+            GridPane.rowIndex="2"
+    />
+    <PasswordField
+            fx:id="pwfPassword"
+            GridPane.columnIndex="1"
+            GridPane.rowIndex="2"
+    />
+
+    <HBox
+            spacing="10"
+            alignment="bottom_right"
+            GridPane.columnIndex="1"
+            GridPane.rowIndex="4"
+    >
+    <!-- Botón de Acceso -->
+    <Button text = "Acceder "
+            onAction="#onButtonEntrarClicked"
+    />
+    </HBox>
+
+    <!-- Texto de Respuesta -->
+    <Text text = "..."
+          fx:id="lblRespuesta"
+          GridPane.columnIndex="1"
+          GridPane.rowIndex="5"
+    />
+
+</GridPane>

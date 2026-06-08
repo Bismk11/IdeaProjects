@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<!--
+        Luis Manuel Cárdenas Ibarra s22120144
+        Bismarck Rivera Zavala s22120167
+-->
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="itsur.edu.mx.pruebas.avisoController"
+            prefHeight="400.0" prefWidth="600.0"
+>
+<children>
+    <Label fx:id="lbAnu" alignment="CENTER" contentDisplay="CENTER" layoutX="74.0" layoutY="23.0" text="Registrado con exito" textAlignment="CENTER" textFill="#15a013"/>
+    <Button fx:id="btTerminar" layoutX="112.0" layoutY="50.0" mnemonicParsing="false" onAction="#cerrarVentana" text="Terminar" />
+</children>
+</AnchorPane>
