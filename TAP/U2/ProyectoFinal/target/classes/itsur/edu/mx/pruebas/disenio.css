@@ -1,0 +1,25 @@
+/*
+Luis Manuel Cárdenas Ibarra s22120144
+Bismarck Rivera Zavala s22120167
+*/
+.root {
+    -fx-background-image: url("fondo.png");
+    -fx-background-size: cover;
+}
+.label{
+    -fx-font-size: 20px;
+}
+.button{
+    -fx-font-size: 20px;
+    -fx-background-color: #4fcb22, rgba(0, 0, 0, 0);
+    -fx-effect: dropshadow( three-pass-box , rgb(72, 154, 49), 5, 0.0 , 0 , 1 );
+}
+#lblWelcome{
+    -fx-font-size: 32px;
+}
+#lblInfo{
+    -fx-font-size: 24px;
+}
+#lblClave{
+    -fx-font-size: 24px;
+}
